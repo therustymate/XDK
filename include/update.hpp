@@ -21,7 +21,7 @@ namespace XDK::Update {
 
     struct Release {
         std::string     version;
-        std::string     url;x
+        std::string     url;
         std::string     notes;
     };
 
